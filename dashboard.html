@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Dashboard</title>
+  <link rel="stylesheet"
+ href="style.css">
+ </head>
+ <body>
+   
+ <nav>
+   <a href="#"
+   onclick="showSection('home')">Home</a>
+   <a href="#"
+   onclick="showSection('subjects')">My Subjects</a>
+   <a href="#"
+   onclick="showSection('homework')">Homework</a>
+   <a href="#"
+   onclick="showSection('notices')">Notices</a>
+   
+   <a href="#"
+   onclick="showSection('profile')">Profile</a>
+   <a href="#"
+   onclick="showSection('results')">Results</a>
+   <a href="#"
+   onclick="showSection('timetable')">Timetable</a>
+   <a href="index.html">Close</a>
+   </nav>
+  
+   <div id="home">
+ <h1>Welcome to Your Dashboard</h1>
+ <p>Here you can check your Subjects,homework and school notices.</p>
+ </div>
+ 
+ <div id="subjects"
+ style="display:none;">
+   <h2>My Subjects</h2>
+   <ul>
+     <li>Math</li>
+     <li>English</li>
+     <li>Science</li>
+     <li>Agriculture</li>
+   </ul>
+   </div>
+   
+   <div id="homework"
+   style="display:none;">
+     <h2>Homework</h2>
+     <ul>
+       <li>Math:Solve page 24, exercises 1-10</li>
+       <li>English:Write a short story</li>
+       <li>Science:Read Chapter 5</li>
+     </ul>
+     </div>
+     
+     <div id="notices"
+     style="display:none;">
+       <h2>Notices</h2>
+       <p>school closes early on friday for sports day.</p>
+       <p>Submit project reports by next Monday.</p>
+       </div>
+       <div id="profile"
+       style="display:none;">
+       <h2>Student Id-card</h2>
+       <div class="id-card">
+         <h3>My School</h3>
+       
+       <img id="profilePic" 
+     class="id-photo">
+     
+       <input type="file" accept="image/*"
+       onchange="loadPhoto(event)"><br><br> 
+        
+      <p><b>Name:</b></p>
+      <input type="text"
+    id="studentName" placeholder="Enter your name">
+    
+      <p><b>Class:</b></p>
+      <input type="text"
+    id="studentClass" placeholder="Enter your name">
+    
+      <button
+   onclick="saveProfile()">Save Profile</button>
+     <p id="saveMsg"></p>
+     </div>
+   
+   </div>
+       
+       <div id="results"
+       style="display:none;">
+       <h2>Results</h2>
+       
+    <div id="teacherPanel">
+      <label>Math:</label><br>
+      <input type="number"
+    id="math"><br><br>
+    
+    <label>English:</label><br>
+    <input type="number"
+    id="math"><br><br>
+    
+    <label>Science:</label><br>
+    <input type="number"
+    id="science"><br><br>
+    
+    <label>Agriculture</label><br>
+    <input type="number"
+    id="agriculture"><br><br>
+    
+    <button
+    onclick="saveResults()">save Results</button>
+   
+   </div id="studentPanel">
+   <p>Math: <span id="showMath"></span></p>
+   <p>English: <span id="showEnglish"></span></p>
+   <p>Science: <span id="showScience"></span></p>
+   <p>Agriculture: <span id="showAgriculture"></span></p>
+   </div>
+  </div>
+   
+   
+   
+      <p id="resultmsg"></p>
+      </div>
+      
+         <div id="timetable"
+         style="display:none;">
+           <h2>Timetable</h2>
+           <p>Monday - Friday</p>
+           <ul>
+             <li>07:30 - Math</li>
+             <li>08:30 - English</li>
+             <li>09:30 - Science</li>
+             <li>10:30 - Agriculture</li>
+           </ul>
+           </div>
+       
+       <script src="dashboard.js"></script>
+ </body>
+ 
